@@ -1,6 +1,6 @@
-# Loan Approval Prediction — Python Desktop Working Model
+Loan Approval Prediction — Python Desktop Working Model
 
-## Project contents
+-->Project contents:
 - `app.py` — Tkinter desktop application (no website/browser required)
 - `loan_dataset_10000.csv` — generated 10,000-row synthetic dataset
 - `decision_tree.joblib` — trained Decision Tree pipeline
@@ -9,8 +9,8 @@
 - `train_model.py` — script to retrain both models
 - `requirements.txt` — Python dependencies
 
-## Run on Windows
-1. Install Python 3.10 or newer. During installation, tick **Add Python to PATH**.
+-->Run on Windows:
+1. Install Python 3.10 or newer. During installation, tick 'Add Python to PATH'.
 2. Extract this ZIP file.
 3. Open the extracted folder in File Explorer.
 4. Click the folder address bar, type `cmd`, and press Enter.
@@ -21,7 +21,7 @@
    ```
 The desktop app should open in a separate window. It does not need a browser.
 
-## Retrain models
+-->Retrain models:
 If you change the CSV dataset, run:
 ```
 py train_model.py
@@ -31,7 +31,7 @@ Then start the app again:
 py app.py
 ```
 
-## Dataset fields
+-->Dataset fields:
 The CSV contains 15 input features and one target:
 - Applicant_Income
 - Coapplicant_Income
@@ -50,5 +50,5 @@ The CSV contains 15 input features and one target:
 - Collateral_Value
 - Loan_Status (target: 1 = Approved, 0 = Rejected)
 
-## Important academic note
+-->Important academic note:
 The CSV is synthetically generated for a classroom demonstration. Its approved/rejected class balance is calibrated to approximately match the 65.55% approved and 34.45% rejected distribution stated in the presentation. It is not a real bank dataset and does not reproduce the exact experimental results in the research paper. The metrics displayed in the app are calculated from this generated dataset's stratified 80:20 split. This is an educational prototype, not a real lending decision system.
